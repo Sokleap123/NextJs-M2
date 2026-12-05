@@ -56,8 +56,8 @@ export default function MobileNavbarComponent() {
               </Accordion>
 
               <div className="flex flex-col gap-3">
-                <Button variant="outline" render={<a href={'/login'} />} nativeButton={false}>Login</Button>
-                <Button render={<a href={'/register'} />} nativeButton={false}>Register</Button>
+                <Button variant="outline" render={<Link href="/login" />} nativeButton={false}>Login</Button>
+                <Button render={<Link href="/register" />} nativeButton={false}>Register</Button>
               </div>
             </div>
           </SheetContent>

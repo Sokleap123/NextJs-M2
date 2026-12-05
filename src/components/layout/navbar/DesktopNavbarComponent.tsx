@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/navigation-menu";
 
 import Image from "next/image";
+import Link from "next/link";
 import { menuList } from "@/lib/menu-list";
 import { MenuItem } from "./NavbarComponent";
 
@@ -38,8 +39,8 @@ export default function DesktopNavbarComponent() {
 
       {/* login and register button */}
       <div className="flex gap-2 justify-self-end">
-        <Button variant="outline" size="sm" render={<a href={'/login'} />} nativeButton={false}>Login</Button>
-        <Button size="sm" render={<a href={'/register'} />} nativeButton={false}>Register</Button>
+        <Button variant="outline" size="sm" render={<Link href="/login" />} nativeButton={false}>Login</Button>
+        <Button size="sm" render={<Link href="/register" />} nativeButton={false}>Register</Button>
       </div>
     </nav>
   )
